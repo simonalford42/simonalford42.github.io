@@ -40,9 +40,14 @@ Edward Gu, **Simon Alford**, Omar Costilla-Reyes, Miles Cranmer, Kevin Ellis<br>
 *M.Eng. Thesis, MIT*, 2021
 [[pdf](https://dspace.mit.edu/bitstream/handle/1721.1/139305/Alford-salford-meng-eecs-2021-thesis.pdf)]
 
+**GraphChallenge.org Sparse Deep Neural Network Performance**<br>
+Jeremy Kepner, **Simon Alford**, Vijay Gadepally, Michael Jones, Lauren Milechin, Albert Reuther, Ryan Robinett, Sid Samsi<br>
+*IEEE HPEC*, 2020
+[[arxiv](https://arxiv.org/abs/2004.01181)]
+
 **Dreaming with ARC**<br>
-Andrzej Banburski, Anshula Gandhi, **Simon Alford**, Sylee Dandekar, Peter Chin, Tomaso A. Poggio<br>
-*NeurIPS Workshop on Learning Meets Combinatorial Algorithms (LMCA)*, 2020
+Andrzej Banburski\*, **Simon Alford**\*, Anshula Gandhi\*, Sylee Dandekar, Peter Chin, Tomaso A. Poggio<br>
+*NeurIPS Workshop on Learning Meets Combinatorial Algorithms (LMCA)*, 2020. \*Equal contribution
 [[pdf](https://openreview.net/pdf?id=-gjy2V1ko6t)]
 
 **Training Behavior of Sparse Neural Network Topologies**<br>
