@@ -1,5 +1,10 @@
 ## Papers & Preprints
 
+**Learning to Discover Equations by Evolving Evolutionary Algorithms**<br>
+**Simon Alford**, Michael Opheim, Jaideep Ray, Sivasankaran Rajamanickam, Miles Cranmer, Kevin Ellis<br>
+*Under review*, 2026
+[[pdf](papers/alford2026_learning_to_discover_preprint.pdf)]
+
 **Distilling Neural Networks into Equations to Predict Planetary Instability**<br>
 **Simon Alford**, Edward Gu, Omar Costilla-Reyes, Dan Tamayo, Miles Cranmer, Kevin Ellis<br>
 *Preprint*, 2026
