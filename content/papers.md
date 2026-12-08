@@ -7,7 +7,7 @@
 
 **Distilling Neural Networks into Equations to Predict Planetary Instability**<br>
 **Simon Alford**, Edward Gu, Omar Costilla-Reyes, Dan Tamayo, Miles Cranmer, Kevin Ellis<br>
-*Preprint*, 2026
+*Under review*, 2026
 [[arxiv](https://arxiv.org/abs/2610.35617)] [[code](https://github.com/simonalford42/planet_eqs)]
 
 **OmniCode: A Benchmark for Evaluating Software Development Agents**<br>
